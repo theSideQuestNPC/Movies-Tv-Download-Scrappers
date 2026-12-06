@@ -1,0 +1,48 @@
+{
+  "name": "download-scrapers",
+  "version": "1.0.0",
+  "description": "Standalone TypeScript scrapers for 4khdhub, streamrip, and vidvault",
+  "main": "index.ts",
+  "types": "index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "lint": "eslint . --ext .ts",
+    "format": "prettier --write \"**/*.ts\"",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "scraper",
+    "video",
+    "streaming",
+    "download",
+    "4khdhub",
+    "streamrip",
+    "vidvault"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.0",
+    "eslint": "^8.55.0",
+    "@typescript-eslint/eslint-plugin": "^6.15.0",
+    "@typescript-eslint/parser": "^6.15.0",
+    "prettier": "^3.1.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "4khdhub.ts",
+    "streamrip.ts",
+    "vidvault.ts",
+    "index.ts",
+    "index.d.ts",
+    "README.md",
+    "MANUAL.md",
+    "FOR_VIBE_CODER.md",
+    "DISCLAIMER.md",
+    "LICENSE"
+  ]
+}
