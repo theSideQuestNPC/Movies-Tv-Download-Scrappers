@@ -30,7 +30,7 @@ Three resolvers in one small package, with no framework and no app around them. 
 | --- | --- | --- |
 | `resolveKhdhub` | `4khdhub.ts` | Direct download links |
 | `resolveStreamrip` | `streamrip.ts` | Direct download links |
-| `resolveVidvault` | `vidvault.ts` | HLS streams |
+| `resolveVidvault` | `vidvault.ts` | Direct download links|
 
 `index.ts` re-exports all three.
 
